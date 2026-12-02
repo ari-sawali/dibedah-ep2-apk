@@ -1,0 +1,497 @@
+{
+ "fps": 30,
+ "dur": 66.02,
+ "vo": [
+  {
+   "file": "f1.wav",
+   "start": 0.1,
+   "dur": 6.403
+  },
+  {
+   "file": "f2.wav",
+   "start": 6.753,
+   "dur": 7.362
+  },
+  {
+   "file": "f3.wav",
+   "start": 14.365,
+   "dur": 30.867
+  },
+  {
+   "file": "f4.wav",
+   "start": 45.482,
+   "dur": 14.739
+  },
+  {
+   "file": "f5.wav",
+   "start": 60.471,
+   "dur": 5.2
+  }
+ ],
+ "bounds": [
+  6.75,
+  14.37,
+  45.48,
+  60.47
+ ],
+ "steps": [
+  14.37,
+  23.18,
+  30.35,
+  36.96
+ ],
+ "ev": {
+  "drop_land": 0.8,
+  "count0": 0.55,
+  "mb_slam": 2.05,
+  "qmark": 4.35,
+  "logo_in": 60.72,
+  "final": 65.27,
+  "rename": 10.95,
+  "burst": 12.7,
+  "stamp": 38.26,
+  "bar_in": 45.83,
+  "perm_in": 52.85,
+  "circle": 56.38
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "type": "impact",
+   "gain": 0.85
+  },
+  {
+   "t": 0.8,
+   "type": "thud",
+   "gain": 0.9
+  },
+  {
+   "t": 0.55,
+   "type": "ticks",
+   "d": 1.4999999999999998,
+   "step": 0.07,
+   "gain": 0.45
+  },
+  {
+   "t": 2.05,
+   "type": "thud",
+   "gain": 0.85
+  },
+  {
+   "t": 2.05,
+   "type": "bell",
+   "f": 392,
+   "gain": 0.45
+  },
+  {
+   "t": 4.35,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 4.569999999999999,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 4.79,
+   "type": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 6.45,
+   "type": "whoosh",
+   "d": 0.5,
+   "gain": 0.8
+  },
+  {
+   "t": 14.069999999999999,
+   "type": "whoosh",
+   "d": 0.5,
+   "gain": 0.8
+  },
+  {
+   "t": 45.18,
+   "type": "whoosh",
+   "d": 0.5,
+   "gain": 0.8
+  },
+  {
+   "t": 60.17,
+   "type": "whoosh",
+   "d": 0.5,
+   "gain": 0.8
+  },
+  {
+   "t": 6.75,
+   "type": "thud",
+   "gain": 0.4
+  },
+  {
+   "t": 14.37,
+   "type": "thud",
+   "gain": 0.4
+  },
+  {
+   "t": 45.48,
+   "type": "thud",
+   "gain": 0.4
+  },
+  {
+   "t": 60.47,
+   "type": "thud",
+   "gain": 0.4
+  },
+  {
+   "t": 10.95,
+   "type": "glitch",
+   "d": 0.45,
+   "gain": 0.8
+  },
+  {
+   "t": 12.7,
+   "type": "pop",
+   "gain": 0.55
+  },
+  {
+   "t": 12.79,
+   "type": "pop",
+   "gain": 0.55
+  },
+  {
+   "t": 12.879999999999999,
+   "type": "pop",
+   "gain": 0.55
+  },
+  {
+   "t": 12.969999999999999,
+   "type": "pop",
+   "gain": 0.55
+  },
+  {
+   "t": 13.059999999999999,
+   "type": "pop",
+   "gain": 0.55
+  },
+  {
+   "t": 13.149999999999999,
+   "type": "pop",
+   "gain": 0.55
+  },
+  {
+   "t": 13.239999999999998,
+   "type": "pop",
+   "gain": 0.55
+  },
+  {
+   "t": 13.33,
+   "type": "pop",
+   "gain": 0.55
+  },
+  {
+   "t": 13.45,
+   "type": "plink",
+   "gain": 0.5
+  },
+  {
+   "t": 23.18,
+   "type": "pop",
+   "gain": 0.7
+  },
+  {
+   "t": 30.35,
+   "type": "pop",
+   "gain": 0.7
+  },
+  {
+   "t": 36.96,
+   "type": "pop",
+   "gain": 0.7
+  },
+  {
+   "t": 23.68,
+   "type": "ticks",
+   "d": 2.4,
+   "step": 0.09,
+   "gain": 0.35
+  },
+  {
+   "t": 37.41,
+   "type": "riser",
+   "d": 0.85,
+   "gain": 0.7
+  },
+  {
+   "t": 38.26,
+   "type": "impact",
+   "gain": 0.95
+  },
+  {
+   "t": 38.26,
+   "type": "bell",
+   "f": 523,
+   "gain": 0.5
+  },
+  {
+   "t": 38.26,
+   "type": "clap",
+   "gain": 0.7
+  },
+  {
+   "t": 45.83,
+   "type": "ticks",
+   "d": 1.8,
+   "step": 0.08,
+   "gain": 0.4
+  },
+  {
+   "t": 52.85,
+   "type": "pop",
+   "gain": 0.55
+  },
+  {
+   "t": 53.230000000000004,
+   "type": "pop",
+   "gain": 0.55
+  },
+  {
+   "t": 53.61,
+   "type": "pop",
+   "gain": 0.55
+  },
+  {
+   "t": 53.99,
+   "type": "pop",
+   "gain": 0.55
+  },
+  {
+   "t": 56.38,
+   "type": "thud",
+   "gain": 0.8
+  },
+  {
+   "t": 56.38,
+   "type": "bell",
+   "f": 196,
+   "gain": 0.55
+  },
+  {
+   "t": 60.72,
+   "type": "sparkle",
+   "gain": 0.7
+  },
+  {
+   "t": 65.27,
+   "type": "sparkle",
+   "gain": 0.6
+  }
+ ],
+ "music": {
+  "bpm": 100,
+  "bars": [
+   "Am",
+   "F",
+   "Dm",
+   "E",
+   "Am",
+   "F",
+   "Dm",
+   "E",
+   "Am",
+   "F",
+   "Dm",
+   "E",
+   "Am",
+   "F",
+   "Dm",
+   "E",
+   "Am",
+   "F",
+   "Dm",
+   "E",
+   "Am",
+   "F",
+   "Dm",
+   "E",
+   "Am",
+   "F",
+   "Dm",
+   "E",
+   "Am",
+   "F",
+   "Dm",
+   "E",
+   "Am",
+   "F",
+   "Dm",
+   "E"
+  ],
+  "breaks": [
+   [
+    45.48,
+    47.279999999999994
+   ]
+  ],
+  "build": [
+   35.86,
+   37.41
+  ],
+  "final": 65.27,
+  "arp_from": 2.0,
+  "hat_from": 1.2,
+  "clap_from": 4.8,
+  "final_chord": "Am"
+ },
+ "captions": [
+  {
+   "start": 0.1,
+   "end": 1.58,
+   "text": "Lo download aplikasi,"
+  },
+  {
+   "start": 1.58,
+   "end": 3.06,
+   "text": "ukurannya 200 MB."
+  },
+  {
+   "start": 3.06,
+   "end": 5.03,
+   "text": "Isinya apa aja sih"
+  },
+  {
+   "start": 5.03,
+   "end": 6.5,
+   "text": "sampe segede itu?"
+  },
+  {
+   "start": 6.75,
+   "end": 8.49,
+   "text": "File APK itu sebenernya"
+  },
+  {
+   "start": 8.49,
+   "end": 11.08,
+   "text": "cuma file ZIP yang diganti namanya."
+  },
+  {
+   "start": 11.08,
+   "end": 12.82,
+   "text": "Ganti .apk jadi .zip,"
+  },
+  {
+   "start": 12.82,
+   "end": 14.11,
+   "text": "isinya langsung keliatan."
+  },
+  {
+   "start": 14.37,
+   "end": 15.47,
+   "text": "Satu, AndroidManifest."
+  },
+  {
+   "start": 15.47,
+   "end": 18.77,
+   "text": "Ini KTP-nya aplikasi, isinya nama, ikon,"
+  },
+  {
+   "start": 18.77,
+   "end": 23.18,
+   "text": "sama daftar izin: boleh akses kamera, lokasi, kontak."
+  },
+  {
+   "start": 23.18,
+   "end": 24.29,
+   "text": "Dua, classes.dex."
+  },
+  {
+   "start": 24.29,
+   "end": 27.04,
+   "text": "Ini otaknya, semua kode programnya,"
+  },
+  {
+   "start": 27.04,
+   "end": 30.35,
+   "text": "cuma udah dikompilasi jadi bahasa mesin."
+  },
+  {
+   "start": 30.35,
+   "end": 33.11,
+   "text": "Tiga, folder res sama assets."
+  },
+  {
+   "start": 33.11,
+   "end": 36.96,
+   "text": "Layout tampilan, gambar, suara, semua di sini."
+  },
+  {
+   "start": 36.96,
+   "end": 39.17,
+   "text": "Empat, tanda tangan digital."
+  },
+  {
+   "start": 39.17,
+   "end": 43.03,
+   "text": "Bukti aplikasi ini beneran dari developer aslinya,"
+  },
+  {
+   "start": 43.03,
+   "end": 45.23,
+   "text": "bukan hasil utak-atik orang."
+  },
+  {
+   "start": 45.48,
+   "end": 47.94,
+   "text": "Jadi intinya, ukuran aplikasi gede itu"
+  },
+  {
+   "start": 47.94,
+   "end": 49.58,
+   "text": "biasanya bukan dari kodenya,"
+  },
+  {
+   "start": 49.58,
+   "end": 51.21,
+   "text": "tapi dari gambar, video,"
+  },
+  {
+   "start": 51.21,
+   "end": 52.85,
+   "text": "dan library di dalemnya."
+  },
+  {
+   "start": 52.85,
+   "end": 54.9,
+   "text": "Dan izin di manifest itu"
+  },
+  {
+   "start": 54.9,
+   "end": 56.54,
+   "text": "yang paling penting dicek,"
+  },
+  {
+   "start": 56.54,
+   "end": 58.17,
+   "text": "karena di situlah aplikasi"
+  },
+  {
+   "start": 58.17,
+   "end": 60.22,
+   "text": "minta akses ke data lo."
+  },
+  {
+   "start": 60.47,
+   "end": 62.03,
+   "text": "Follow seri DIBEDAH."
+  },
+  {
+   "start": 62.03,
+   "end": 63.07,
+   "text": "Episode berikutnya,"
+  },
+  {
+   "start": 63.07,
+   "end": 65.67,
+   "text": "gimana hacker nebak password lo."
+  }
+ ]
+}
