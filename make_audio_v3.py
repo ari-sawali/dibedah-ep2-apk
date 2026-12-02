@@ -139,8 +139,8 @@ for bi in range(nb):
         for k in range(16):
             f = ch[0] * (2 if k % 4 == 2 else 1)
             place(music, bass(f, .17), t0 + k * BEAT / 4, 0, 1.0 if k % 2 == 0 else .68)
-            if k % 2 == 0: place(music, subpulse(f), t0 + k * BEAT / 4, 0, .8)
-            if k % 4 == 2 and t0 >= 2 * BAR: place(music, drive(ch[0] * 2), t0 + k * BEAT / 4, 0, .34)
+            if k % 2 == 0: place(music, subpulse(f), t0 + k * BEAT / 4, 0, .9)
+            if k % 4 == 2 and t0 >= 2 * BAR: place(music, drive(ch[0] * 2), t0 + k * BEAT / 4, 0, .4)
         place(music, np.sin(2*np.pi*(ch[0]/2)*tt(BAR*.95)) * np.minimum(1, tt(BAR*.95)/.05) * np.minimum(1, (BAR*.95 - tt(BAR*.95))/.2), t0, 0, .6)
     if t0 >= M.get('arp_from', 0) and t0 < FINAL:
         if inbreak:
@@ -149,9 +149,9 @@ for bi in range(nb):
             notes = [ch[0]*2, ch[1]*2, ch[2]*2, ch[1]*4, ch[2]*2, ch[1]*2, ch[0]*4, ch[2]*4]
             for k in range(16):
                 x = t0 + k * BEAT / 4; pan = ((k % 4) - 1.5) * .3
-                place(music, pluck(notes[k % 8]), x, pan, .5)
-                place(music, pluck(notes[k % 8], .22), x + BEAT * .75, -pan, .2)
-                if t0 >= 30: place(music, pluck(notes[k % 8] * 2, .2), x, -pan * .6, .26)
+                place(music, pluck(notes[k % 8]), x, pan, .58)
+                place(music, pluck(notes[k % 8], .22), x + BEAT * .75, -pan, .24)
+                if t0 >= 30: place(music, pluck(notes[k % 8] * 2, .2), x, -pan * .6, .3)
     if t0 < FINAL:
         g = .38 if inbreak else .2; pf = [x * 2 for x in ch]
         place(music, pad(pf, BAR, 1.003), t0, -.5, g); place(music, pad(pf, BAR, .997), t0, .5, g)
@@ -194,16 +194,16 @@ for v in cues['vo']:
 env = np.ones(N)
 for v in cues['vo']:
     a = int(max(0, v['start'] - 0.05) * SR); b = int(min(DUR, v['start'] + v['dur'] + 0.08) * SR)
-    env[a:b] = 0.40
+    env[a:b] = 0.46
 env = sosfilt(butter(2, 5, btype='low', fs=SR, output='sos'), env)
-env = np.clip(env, 0.40, 1.0)
+env = np.clip(env, 0.46, 1.0)
 
 n = int(DUR * SR)
 cp_t = [0, 6, 14, 35, 45, 47.3, 60.4, 65.27, DUR + 1]
 cp_g = [.85, .95, 1.0, 1.12, 1.18, 1.18, 1.22, 1.34, 1.34]
 inten = np.interp(np.arange(N) / SR, cp_t, cp_g)
 inten = sosfilt(butter(2, .5, btype='low', fs=SR, output='sos'), inten)
-bed = (music * duck[:, None] * .72 + drums * .92) * env[:, None] * inten[:, None]
+bed = (music * duck[:, None] * .85 + drums * 1.0) * env[:, None] * inten[:, None]
 mix = np.tanh((bed + sfx * .95 + vobuf * 1.05) * .9)[:n]
 fo = int(.8 * SR); mix[-fo:] *= np.linspace(1, 0, fo)[:, None]
 mix = mix / np.max(np.abs(mix)) * .9
